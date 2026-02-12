@@ -1,16 +1,93 @@
-# React + Vite
+# TapGro Frontend Assessment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Product Listing Web Application built using **React + Vite**.
 
-Currently, two official plugins are available:
+This project fetches product data from a public API and displays it in a modern, responsive grid layout with proper loading and error handling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://tapgro-frontend-assessment.vercel.app/
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 GitHub Repository
+
+🔗 https://github.com/Ganesh2002-art/tapgro-frontend-assessment
+
+---
+
+## 📌 Features
+
+- Fetch products from FakeStore API
+- Display products in responsive grid layout
+- Modern premium UI design
+- Loading indicator while fetching data
+- User-friendly error handling
+- Fully responsive (Desktop, Tablet, Mobile)
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- JavaScript
+- CSS (Custom Styling)
+- FakeStore API
+
+---
+
+## 🔗 API Used
+
+https://fakestoreapi.com/products
+
+---
+
+## 📦 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/tapgro-frontend-assessment.git
+Navigate to project folder:
+
+cd tapgro-frontend-assessment
+Install dependencies:
+
+npm install
+Start development server:
+
+npm run dev
+Open browser:
+
+http://localhost:5173
+📁 Project Structure
+src/
+ ├── components/
+ │     └── ProductCard.jsx
+ ├── App.jsx
+ ├── App.css
+ └── main.jsx
+🎯 Implementation Details
+Used useEffect for API fetching.
+
+Managed loading and error states using useState.
+
+Implemented responsive layout using CSS Grid.
+
+Added hover effects and modern UI styling.
+
+Ensured clean and maintainable component structure.
+
+📱 Responsive Design
+4 columns on desktop
+
+2–3 columns on tablet
+
+1 column on mobile
+
+Balanced left-right spacing
+
+👨‍💻 Author
+Devana SIva Naga Ganesh Babi
