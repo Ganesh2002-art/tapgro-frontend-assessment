@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #f9fbff 0%, #eef2f7 100%);
+  width: 100%;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* App wrapper */
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center all content */
+}
+
+/* Premium Header */
+.header {
+  max-width: 800px;
+  width: 100%;
+  margin: 40px auto 60px;
+  text-align: center;
+  padding: 0 20px; /* Add padding for small screens */
+}
+
+.header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.header p {
+  font-size: 17px;
+  color: #6b7280;
+}
+
+/* Decorative line */
+.header::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #2563eb;
+  display: block;
+  margin: 20px auto 0;
+  border-radius: 10px;
+}
+
+/* Centered Container - FIXED */
+.container {
+  width: 100%;
+  max-width: 1440px; /* Optimal max width for large screens */
+  margin: 0 auto;
+  padding: 0 40px 80px; /* Balanced padding on both sides */
+}
+
+/* Premium Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  width: 100%;
+}
+
+/* Responsive - ADJUSTED PADDING */
+@media (max-width: 1400px) {
+  .container {
+    padding: 0 30px 80px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .container {
+    padding: 0 25px 80px;
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .container {
+    padding: 0 20px 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 16px 50px;
+  }
+  .grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 32px;
+  }
+  
+  .header {
+    margin: 30px auto 40px;
+    padding: 0 16px;
+  }
+}
+
+/* Status messages */
+.status {
+  text-align: center;
+  padding: 120px 20px;
+  font-size: 18px;
+  color: #374151;
+  width: 100%;
+}
+
+.error {
+  color: #dc2626;
+}
